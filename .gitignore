@@ -1,0 +1,27 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Environment / secrets -- never commit real keys
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ADK runtime files (session database, local .env)
+Fitbro/.adk/session.db
+Fitbro/.adk/.env
+
+# Portable node binary (not needed on CI/cloud)
+node-portable/
+node_portable.zip
+
+# Windows helper
+start_server.bat

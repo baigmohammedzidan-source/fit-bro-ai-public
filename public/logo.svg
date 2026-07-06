@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FitBro AI">
+  <rect width="64" height="64" rx="16" fill="#0f172a"/>
+  <path d="M20 34c0-8.3 6.7-15 15-15s15 6.7 15 15c0 4.8-2.2 9.1-5.6 12h-18.8C22.2 43.1 20 38.8 20 34Z" fill="#39ff14"/>
+  <path d="M24 31h16" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M26 25h4" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M34 25h4" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M23 39h18" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M32 15v8" stroke="#39ff14" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

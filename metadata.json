@@ -1,0 +1,6 @@
+{
+  "name": "Fit Bro AI",
+  "description": "A fitness tracking and AI chat application powered by Fit Bro, Gym Bro, and Mr. Cook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

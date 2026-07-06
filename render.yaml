@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: fit-bro-ai
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: PYTHON_BIN
+        value: python3
